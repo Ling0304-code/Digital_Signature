@@ -1,0 +1,42 @@
+{
+  "pengajuan": [
+    {
+      "id": "AJU-20261216233911-50ba19",
+      "pengaju": "Samrina",
+      "organisasi": "OSIS",
+      "nama_kegiatan": "LDK",
+      "tujuan_pejabat_id": "guru_pembina",
+      "tujuan_label": "Guru Penanggung Jawab (Siti Aminah, S.Pd.)",
+      "nama_file_asli": "08_activity_notifikasi_lintas_peran.png",
+      "file_asli_disk": "AJU-20261216233911-50ba19_08_activity_notifikasi_lintas_peran.png",
+      "waktu_ajuan": "2026-12-16 23:39 WIB",
+      "status": "SUDAH_DISAHKAN",
+      "nama_file_disahkan": "08_activity_notifikasi_lintas_peran_disahkan.png",
+      "file_disahkan_disk": "AJU-20261216233911-50ba19_disahkan.png",
+      "penandatangan": "Siti Aminah, S.Pd.",
+      "jabatan": "Guru Penanggung Jawab",
+      "pejabat_penandatangan_id": "guru_pembina",
+      "waktu_sah": "2026-12-16T23:58:03+07:00"
+    }
+  ],
+  "pejabat": [
+    {
+      "id": "kepala_sekolah",
+      "nama": "Drs. Budi Santoso, M.Pd.",
+      "jabatan": "Kepala Sekolah",
+      "id_kunci": "6058de34da1a22480895e845aef5b2c61a47acd9158db891dda160a0df79359d",
+      "file_privat": "kepala_sekolah_private.pem",
+      "file_publik": "kepala_sekolah_public.pem",
+      "password_hint": "Kepsek#2026"
+    },
+    {
+      "id": "guru_pembina",
+      "nama": "Siti Aminah, S.Pd.",
+      "jabatan": "Guru Penanggung Jawab",
+      "id_kunci": "93ff3278594ff7033a1e9051e8fb960b45fe7ea41ac86e329a5ee9498bd5bccd",
+      "file_privat": "guru_pembina_private.pem",
+      "file_publik": "guru_pembina_public.pem",
+      "password_hint": "Guru#2026"
+    }
+  ]
+}
